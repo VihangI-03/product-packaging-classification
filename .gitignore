@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/raw/
+data/extracted/
+data/processed/
+models/*.pth
+results/*.png
+.env
