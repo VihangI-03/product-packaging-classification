@@ -1,0 +1,17 @@
+{
+  "train": {
+    "ramyeon_cups": 353,
+    "beverages": 390,
+    "snack_bags": 603
+  },
+  "valid": {
+    "ramyeon_cups": 55,
+    "beverages": 106,
+    "snack_bags": 84
+  },
+  "test": {
+    "ramyeon_cups": 49,
+    "beverages": 58,
+    "snack_bags": 84
+  }
+}
